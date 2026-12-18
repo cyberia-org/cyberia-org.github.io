@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cyberia-org — Independent Software &amp; Web Development Organization</title>
+<meta name="description" content="cyberia-org is an independent software and web development organization building Rust, WebAssembly, and zero-CDN static web applications.">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#">
+    <img src="./assets/cyberia-org-logo.jpg" alt="cyberia-org logo" width="28" height="28">
+    <span>cyberia-org</span>
+  </a>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#stack">Stack</a>
+    <a href="#docs">Docs</a>
+    <a href="https://github.com/cyberia-org" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <img class="hero-logo" src="./assets/cyberia-org-logo.jpg" alt="cyberia-org emblem" width="112" height="112">
+    <p class="badge">Independent Software &amp; Web Development Organization</p>
+    <h1>Memory-safe systems &amp; <span>fast web</span> engineering.</h1>
+    <p class="lead">We design and ship production static websites, WebAssembly engines, and open-source software with automated CI/CD and zero runtime bloat.</p>
+    <div class="cta-row">
+      <a class="btn" href="#work">View Shipped Work (<span id="proj-count">7</span>)</a>
+      <a class="btn btn-ghost" href="https://github.com/cyberia-org" target="_blank" rel="noopener">GitHub Organization</a>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>What We Build</h2>
+    <p class="section-sub">Focused engineering across systems software, WebAssembly, and static web delivery.</p>
+    <div id="services-grid" class="grid two-col"></div>
+  </section>
+
+  <section id="work">
+    <h2>Shipped Work</h2>
+    <p class="section-sub">Live web deployments hosted on GitHub Pages and backed by automated CI.</p>
+    <div id="work-tabs" class="tabs" role="tablist"></div>
+    <div id="work-grid" class="grid two-col"></div>
+  </section>
+
+  <section id="stack">
+    <h2>Engineering Standards</h2>
+    <div class="grid two-col">
+      <article class="card">
+        <h3>Rust + WebAssembly</h3>
+        <p>Business logic lives in dependency-free Rust core crates compiled to <code>wasm32-unknown-unknown</code> via <code>wasm-bindgen</code>.</p>
+      </article>
+      <article class="card">
+        <h3>Zero-CDN Static Delivery</h3>
+        <p>Self-contained HTML, CSS, and assets deployed to <code>gh-pages</code> with no third-party tracker scripts or CDN dependencies.</p>
+      </article>
+      <article class="card">
+        <h3>TDD &amp; CI/CD Pipelines</h3>
+        <p>Every push runs <code>cargo fmt</code>, <code>cargo clippy -D warnings</code>, workspace unit tests, and automated Pages deployment.</p>
+      </article>
+      <article class="card">
+        <h3>Full Engineering Docs</h3>
+        <p>Projects ship with SDD, SDLC, Agile sprint logs, and measured COCOMO II (2000) estimation reports.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About cyberia-org</h2>
+    <div class="card">
+      <p><strong>cyberia-org</strong> is an independent software and web development organization maintained by <a href="https://mr-kumar-abhishek.github.io/" target="_blank" rel="noopener">@Mr-Kumar-Abhishek</a>. We build fast, verifiable web experiences for local businesses and creators alongside open-source systems software.</p>
+      <div class="cta-row left">
+        <a class="btn" href="https://github.com/cyberia-org" target="_blank" rel="noopener">Explore Repositories</a>
+        <a class="btn btn-ghost" href="https://mr-kumar-abhishek.github.io/" target="_blank" rel="noopener">Maintainer Portfolio</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="docs">
+    <h2>Project Docs</h2>
+    <ul class="doc-list">
+      <li><a href="https://github.com/cyberia-org/cyberia-org.github.io/blob/main/docs/SDD.md" target="_blank" rel="noopener">Software Design Document (SDD)</a></li>
+      <li><a href="https://github.com/cyberia-org/cyberia-org.github.io/blob/main/docs/SDLC.md" target="_blank" rel="noopener">Software Development Life Cycle (SDLC)</a></li>
+      <li><a href="https://github.com/cyberia-org/cyberia-org.github.io/blob/main/docs/AGILE-SPRINTS.md" target="_blank" rel="noopener">Agile Sprints</a></li>
+      <li><a href="https://github.com/cyberia-org/cyberia-org.github.io/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener">COCOMO II (2000) Report</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>© cyberia-org · Independent Software &amp; Web Development Organization · Built with Rust + WASM</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

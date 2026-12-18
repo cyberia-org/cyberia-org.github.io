@@ -1,0 +1,8 @@
+[package]
+name = "cyberia-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core catalog, services, and metadata engine for cyberia-org.github.io"
+
+[dependencies]
