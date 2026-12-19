@@ -97,6 +97,66 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/jinnytty/",
         repo_url: "https://github.com/cyberia-org/jinnytty",
     },
+    Project {
+        id: 8,
+        slug: "iq-city-complex",
+        name: "IQ City Complex",
+        category: "Campus & Community",
+        stack: "Rust + WASM",
+        summary: "Apartment complex portal and 9-place IQ City campus directory.",
+        live_url: "https://cyberia-org.github.io/iq-city-complex/",
+        repo_url: "https://github.com/cyberia-org/iq-city-complex",
+    },
+    Project {
+        id: 9,
+        slug: "iq-city-facility-office",
+        name: "IQ CITY FACILITY OFFICE",
+        category: "Campus & Community",
+        stack: "Rust + WASM",
+        summary: "Facility management office page with resident services checklist.",
+        live_url: "https://cyberia-org.github.io/iq-city-facility-office/",
+        repo_url: "https://github.com/cyberia-org/iq-city-facility-office",
+    },
+    Project {
+        id: 10,
+        slug: "md7-iq-city",
+        name: "Myrtle Dell Tower 7 (MD 7)",
+        category: "Campus & Community",
+        stack: "Rust + WASM",
+        summary: "Residential tower landing page with campus guide and visit notes.",
+        live_url: "https://cyberia-org.github.io/md7-iq-city/",
+        repo_url: "https://github.com/cyberia-org/md7-iq-city",
+    },
+    Project {
+        id: 11,
+        slug: "iq-city-md-4",
+        name: "MD4 (IQ City)",
+        category: "Campus & Community",
+        stack: "Rust + WASM",
+        summary: "Apartment building landing page with tower guide and Maps details.",
+        live_url: "https://cyberia-org.github.io/iq-city-md-4/",
+        repo_url: "https://github.com/cyberia-org/iq-city-md-4",
+    },
+    Project {
+        id: 12,
+        slug: "iq-city-badminton-court",
+        name: "IQ City Badminton Court",
+        category: "Campus & Community",
+        stack: "Rust + WASM",
+        summary: "Badminton court page with live Rust+WASM 21-point BWF scoreboard.",
+        live_url: "https://cyberia-org.github.io/iq-city-badminton-court/",
+        repo_url: "https://github.com/cyberia-org/iq-city-badminton-court",
+    },
+    Project {
+        id: 13,
+        slug: "tinku-ambulance",
+        name: "Tinku Ambulance Service",
+        category: "Local Business",
+        stack: "Rust + WASM",
+        summary: "24-hour ambulance service page with transport checklist and helplines.",
+        live_url: "https://cyberia-org.github.io/tinku-ambulance/",
+        repo_url: "https://github.com/cyberia-org/tinku-ambulance",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -193,12 +253,13 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 7);
+        assert_eq!(project_count(), 13);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
-        assert_eq!(projects_by_category("local business").len(), 5);
+        assert_eq!(projects_by_category("local business").len(), 6);
+        assert_eq!(projects_by_category("campus & community").len(), 5);
         assert_eq!(projects_by_category("CREATOR WEB").len(), 2);
         assert!(projects_by_category("unknown").is_empty());
     }
