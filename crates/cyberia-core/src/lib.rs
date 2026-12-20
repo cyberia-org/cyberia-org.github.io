@@ -157,6 +157,26 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/tinku-ambulance/",
         repo_url: "https://github.com/cyberia-org/tinku-ambulance",
     },
+    Project {
+        id: 14,
+        slug: "rs-pharamaceuticals",
+        name: "RS Pharmaceuticals",
+        category: "Local Business",
+        stack: "Rust + WASM",
+        summary: "Pharmacy & chemist landing page with storefront photo and medicine checklist.",
+        live_url: "https://cyberia-org.github.io/rs-pharamaceuticals/",
+        repo_url: "https://github.com/cyberia-org/rs-pharamaceuticals",
+    },
+    Project {
+        id: 15,
+        slug: "rx-pharmacy",
+        name: "RX Pharmacy",
+        category: "Local Business",
+        stack: "Rust + WASM",
+        summary: "Pharmacy & chemist page at IQ City Road with storefront photo & delivery info.",
+        live_url: "https://cyberia-org.github.io/rx-pharmacy/",
+        repo_url: "https://github.com/cyberia-org/rx-pharmacy",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -253,12 +273,12 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 13);
+        assert_eq!(project_count(), 15);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
-        assert_eq!(projects_by_category("local business").len(), 6);
+        assert_eq!(projects_by_category("local business").len(), 8);
         assert_eq!(projects_by_category("campus & community").len(), 5);
         assert_eq!(projects_by_category("CREATOR WEB").len(), 2);
         assert!(projects_by_category("unknown").is_empty());

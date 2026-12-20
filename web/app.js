@@ -12,6 +12,8 @@ const FALLBACK_PROJECTS = [
   { id: 11, slug: "iq-city-md-4", name: "MD4 (IQ City)", category: "Campus & Community", stack: "Rust + WASM", summary: "Apartment building landing page with tower guide and Maps details.", live_url: "https://cyberia-org.github.io/iq-city-md-4/", repo_url: "https://github.com/cyberia-org/iq-city-md-4" },
   { id: 12, slug: "iq-city-badminton-court", name: "IQ City Badminton Court", category: "Campus & Community", stack: "Rust + WASM", summary: "Badminton court page with live Rust+WASM 21-point BWF scoreboard.", live_url: "https://cyberia-org.github.io/iq-city-badminton-court/", repo_url: "https://github.com/cyberia-org/iq-city-badminton-court" },
   { id: 13, slug: "tinku-ambulance", name: "Tinku Ambulance Service", category: "Local Business", stack: "Rust + WASM", summary: "24-hour ambulance service page with transport checklist and helplines.", live_url: "https://cyberia-org.github.io/tinku-ambulance/", repo_url: "https://github.com/cyberia-org/tinku-ambulance" },
+  { id: 14, slug: "rs-pharamaceuticals", name: "RS Pharmaceuticals", category: "Local Business", stack: "Rust + WASM", summary: "Pharmacy & chemist landing page with storefront photo and medicine checklist.", live_url: "https://cyberia-org.github.io/rs-pharamaceuticals/", repo_url: "https://github.com/cyberia-org/rs-pharamaceuticals" },
+  { id: 15, slug: "rx-pharmacy", name: "RX Pharmacy", category: "Local Business", stack: "Rust + WASM", summary: "Pharmacy & chemist page at IQ City Road with storefront photo & delivery info.", live_url: "https://cyberia-org.github.io/rx-pharmacy/", repo_url: "https://github.com/cyberia-org/rx-pharmacy" },
 ];
 
 const FALLBACK_SERVICES = [
