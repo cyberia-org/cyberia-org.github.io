@@ -177,6 +177,16 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/rx-pharmacy/",
         repo_url: "https://github.com/cyberia-org/rx-pharmacy",
     },
+    Project {
+        id: 16,
+        slug: "savoolii",
+        name: "savoolii (@savoolii)",
+        category: "Creator Web",
+        stack: "Rust + WASM",
+        summary: "Creator landing page for @savoolii (oolii gang) with VOD search, watchlist & daily quest.",
+        live_url: "https://cyberia-org.github.io/savoolii/",
+        repo_url: "https://github.com/cyberia-org/savoolii",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -273,14 +283,14 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 15);
+        assert_eq!(project_count(), 16);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
         assert_eq!(projects_by_category("local business").len(), 8);
         assert_eq!(projects_by_category("campus & community").len(), 5);
-        assert_eq!(projects_by_category("CREATOR WEB").len(), 2);
+        assert_eq!(projects_by_category("CREATOR WEB").len(), 3);
         assert!(projects_by_category("unknown").is_empty());
     }
 
@@ -297,6 +307,7 @@ mod tests {
         assert!(j.starts_with('[') && j.ends_with(']'));
         assert!(j.contains("\"slug\":\"pillowdear\""));
         assert!(j.contains("\"slug\":\"jinnytty\""));
+        assert!(j.contains("\"slug\":\"savoolii\""));
         assert_eq!(projects_json("none"), "[]");
     }
 
