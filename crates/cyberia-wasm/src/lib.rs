@@ -19,3 +19,13 @@ pub fn org_name() -> String {
 pub fn project_count() -> usize {
     cyberia_core::project_count()
 }
+
+#[wasm_bindgen]
+pub fn categories_json() -> String {
+    cyberia_core::categories_json()
+}
+
+#[wasm_bindgen]
+pub fn viewport_tier(width: u32) -> String {
+    cyberia_core::viewport_tier(width).to_string()
+}

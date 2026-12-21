@@ -262,6 +262,33 @@ pub fn project_count() -> usize {
     PROJECTS.len()
 }
 
+pub const CATEGORIES: &[&str] = &[
+    "All",
+    "Local Business",
+    "Campus & Community",
+    "Creator Web",
+];
+
+/// Returns the project category filter list as a JSON array.
+pub fn categories_json() -> String {
+    let rows: Vec<String> = CATEGORIES
+        .iter()
+        .map(|c| format!("\"{}\"", esc(c)))
+        .collect();
+    format!("[{}]", rows.join(","))
+}
+
+/// Maps viewport width in CSS pixels to a responsive screen tier.
+pub fn viewport_tier(width: u32) -> &'static str {
+    match width {
+        0..=379 => "xs",
+        380..=767 => "mobile",
+        768..=1023 => "tablet",
+        1024..=1599 => "desktop",
+        _ => "ultrawide",
+    }
+}
+
 fn esc(s: &str) -> String {
     s.replace('\\', "\\\\").replace('"', "\\\"")
 }
@@ -357,5 +384,16 @@ mod tests {
         assert_eq!(ORG_NAME, "cyberia-org");
         assert!(GITHUB_URL.starts_with("https://github.com/cyberia-org"));
         assert!(MAINTAINER_URL.starts_with("https://"));
+    }
+
+    #[test]
+    fn categories_and_viewport_tiers_work() {
+        let cats = categories_json();
+        assert!(cats.starts_with('[') && cats.contains("Creator Web"));
+        assert_eq!(viewport_tier(320), "xs");
+        assert_eq!(viewport_tier(390), "mobile");
+        assert_eq!(viewport_tier(768), "tablet");
+        assert_eq!(viewport_tier(1440), "desktop");
+        assert_eq!(viewport_tier(2560), "ultrawide");
     }
 }

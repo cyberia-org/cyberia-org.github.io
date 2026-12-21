@@ -78,7 +78,10 @@ section { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.25rem; }
 .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: .75rem; }
 .cta-row.left { justify-content: flex-start; margin-top: 1rem; }
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
   background: var(--accent);
   color: #06131f;
   padding: .75rem 1.3rem;
@@ -95,7 +98,7 @@ section { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.25rem; }
 h2 { margin: 0 0 .4rem; font-size: 1.6rem; }
 .section-sub { margin: 0 0 1.4rem; color: var(--muted); }
 .grid { display: grid; gap: 1rem; }
-.two-col { grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+.two-col { grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); }
 .card {
   background: var(--card);
   border: 1px solid var(--border);
@@ -128,6 +131,7 @@ h2 { margin: 0 0 .4rem; font-size: 1.6rem; }
   background: var(--card);
   color: var(--text);
   border: 1px solid var(--border);
+  min-height: 44px;
   border-radius: 999px;
   padding: .45rem 1rem;
   cursor: pointer;
@@ -145,7 +149,7 @@ h2 { margin: 0 0 .4rem; font-size: 1.6rem; }
   margin: 0;
   display: grid;
   gap: .65rem;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
 }
 .doc-list a {
   display: block;
@@ -161,4 +165,12 @@ footer {
   border-top: 1px solid var(--border);
   color: var(--muted);
   font-size: .85rem;
+}
+@media (min-width: 1600px) {
+  section { max-width: 1200px; }
+}
+@media (max-width: 480px) {
+  .nav { padding: .7rem .9rem; }
+  section { padding: 1.75rem .9rem; }
+  .cta-row .btn { width: 100%; }
 }
