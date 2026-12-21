@@ -1,4 +1,4 @@
-# COCOMO II.2000 & AI Tools Cost Report — `cyberia-org.github.io` & 27-Repo Portfolio
+# COCOMO II.2000 & AI Tools Cost Report — `cyberia-org.github.io` & 28-Repo Portfolio
 
 - **Portal Repository:** https://github.com/cyberia-org/cyberia-org.github.io
 - **Web Report (`gh-pages`):** https://cyberia-org.github.io/cocomo.html
@@ -34,25 +34,25 @@
 | COCOMO II.2000 — Classical Calibrated | 0.883 | 1.20 | 182.5 | 3.88 | 0.31 | **$13,520** | **11,49,161** |
 | COCOMO II.2000 — AI-Tools Calibrated | 0.883 | 0.54 | 81.5 | 3.06 | 0.18 | **$6,035** | **5,12,983** |
 
-### B. Combined 27-Repo `cyberia-org` Portfolio — Code & Configs ($K = 20.997$)
+### B. Combined 28-Repo `cyberia-org` Portfolio — Code & Configs ($K = 21.991$)
 
 | Model | $K$ | Effort $E$ (PM) | Hours (@152h) | Schedule $T$ (mo) | Team $P$ | Est. Cost (USD) | Est. Cost (INR) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Basic COCOMO 81 — Organic | 20.997 | 58.68 | 8,919.1 | 11.75 | 4.99 | **$660,552** | **5,61,46,884** |
-| Basic COCOMO 81 — Semi-Detached | 20.997 | 90.77 | 13,796.9 | 12.11 | 7.49 | **$1,021,804** | **8,68,53,371** |
-| COCOMO II.2000 — Nominal | 20.997 | 83.62 | 12,710.6 | 14.99 | 5.58 | **$941,356** | **8,00,15,286** |
-| COCOMO II.2000 — Classical Calibrated | 20.997 | 31.60 | 4,803.9 | 11.00 | 2.87 | **$355,780** | **3,02,41,310** |
-| COCOMO II.2000 — AI-Tools Calibrated | 20.997 | 11.74 | 1,784.9 | 8.03 | 1.46 | **$132,191** | **1,12,36,228** |
+| Basic COCOMO 81 — Organic | 21.991 | 61.60 | 9,362.9 | 11.97 | 5.15 | **$693,424** | **5,89,41,038** |
+| Basic COCOMO 81 — Semi-Detached | 21.991 | 95.60 | 14,530.5 | 12.33 | 7.75 | **$1,076,133** | **9,14,71,318** |
+| COCOMO II.2000 — Nominal | 21.991 | 87.99 | 13,373.9 | 15.24 | 5.77 | **$990,477** | **8,41,90,568** |
+| COCOMO II.2000 — Classical Calibrated | 21.991 | 33.25 | 5,054.6 | 11.18 | 2.97 | **$374,345** | **3,18,19,333** |
+| COCOMO II.2000 — AI-Tools Calibrated | 21.991 | 12.36 | 1,878.0 | 8.16 | 1.51 | **$139,089** | **1,18,22,557** |
 
-### C. Combined 27-Repo `cyberia-org` Portfolio — All Tracked Text ($K = 22.755$)
+### C. Combined 28-Repo `cyberia-org` Portfolio — All Tracked Text ($K = 23.789$)
 
 | Model | $K$ | Effort $E$ (PM) | Hours (@152h) | Schedule $T$ (mo) | Team $P$ | Est. Cost (USD) | Est. Cost (INR) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Basic COCOMO 81 — Organic | 22.755 | 63.85 | 9,704.8 | 12.13 | 5.26 | **$718,741** | **6,10,92,969** |
-| Basic COCOMO 81 — Semi-Detached | 22.755 | 99.32 | 15,097.0 | 12.50 | 7.95 | **$1,118,092** | **9,50,37,854** |
-| COCOMO II.2000 — Nominal | 22.755 | 91.35 | 13,885.7 | 15.42 | 5.93 | **$1,028,384** | **8,74,12,600** |
-| COCOMO II.2000 — Classical Calibrated | 22.755 | 34.53 | 5,248.0 | 11.31 | 3.05 | **$388,672** | **3,30,37,081** |
-| COCOMO II.2000 — AI-Tools Calibrated | 22.755 | 12.83 | 1,949.9 | 8.26 | 1.55 | **$144,412** | **1,22,75,004** |
+| Basic COCOMO 81 — Organic | 23.789 | 66.90 | 10,168.3 | 12.35 | 5.42 | **$753,072** | **6,40,11,138** |
+| Basic COCOMO 81 — Semi-Detached | 23.789 | 104.39 | 15,867.4 | 12.72 | 8.21 | **$1,175,149** | **9,98,87,672** |
+| COCOMO II.2000 — Nominal | 23.789 | 95.93 | 14,581.2 | 15.66 | 6.13 | **$1,079,888** | **9,17,90,457** |
+| COCOMO II.2000 — Classical Calibrated | 23.789 | 36.26 | 5,510.9 | 11.49 | 3.15 | **$408,137** | **3,46,91,667** |
+| COCOMO II.2000 — AI-Tools Calibrated | 23.789 | 13.47 | 2,047.6 | 8.39 | 1.61 | **$151,644** | **1,28,89,781** |
 
 ---
 
@@ -67,7 +67,7 @@
 | COCOMO II.2000 Classical (3.88 mo, full 2 laptops) | $20 / 1,659 | $101 / 8,621 | **$121** | **10,280** | **112x** | **50x** | 98.00% |
 | Full 100% CapEx Upper Bound (5.5% of $941 / 80,000 INR) | $20 / 1,659 | $52 / 4,423 | **$72** | **6,082** | **189x** | **84x** | 98.81% |
 
-### B. Combined 27-Repo `cyberia-org` Portfolio (100% Pro LLM & 2-Laptop CapEx)
+### B. Combined 28-Repo `cyberia-org` Portfolio (100% Pro LLM & 2-Laptop CapEx)
 
 | Cost Scenario | LLM Total (USD / INR) | HW Depr. (USD / INR) | Total Direct (USD) | Total Direct (INR) | vs. Classical | vs. AI-Tools | Direct Savings (vs. AI-Tools) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -78,7 +78,7 @@
 
 ---
 
-## 4. All 27 `cyberia-org` Projects Breakdown (Code & Configs)
+## 4. All 28 `cyberia-org` Projects Breakdown (Code & Configs)
 
 | Repository | Code SLOC | All SLOC | Nominal (USD / INR) | Classical (USD / INR) | AI-Tools (USD / INR) |
 | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -109,4 +109,5 @@
 | `chemquest-durgapur` | 848 | 880 | $27,590 (`23,45,177 INR`) | $13,031 (`11,07,627 INR`) | **$5,860** (`4,98,116 INR`) |
 | `durgapur-water-treatment-plant` | 830 | 861 | $26,947 (`22,90,493 INR`) | $12,727 (`10,81,800 INR`) | **$5,724** (`4,86,501 INR`) |
 | `dsp-disposal-plant` | 832 | 863 | $27,018 (`22,96,563 INR`) | $12,761 (`10,84,667 INR`) | **$5,739** (`4,87,790 INR`) |
-| **Combined 27-Repo Total** | **20,997** | **22,755** | **$941,356** (`8,00,15,286 INR`) | **$355,780** (`3,02,41,310 INR`) | **$132,191** (`1,12,36,228 INR`) |
+| `iq-city-print-hub` | 994 | 1,034 | $32,857 (`27,92,831 INR`) | $15,519 (`13,19,095 INR`) | **$6,979** (`5,93,236 INR`) |
+| **Combined 28-Repo Total** | **21,991** | **23,789** | **$990,477** (`8,41,90,568 INR`) | **$374,345** (`3,18,19,333 INR`) | **$139,089** (`1,18,22,557 INR`) |

@@ -287,6 +287,16 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/dsp-disposal-plant/",
         repo_url: "https://github.com/cyberia-org/dsp-disposal-plant",
     },
+    Project {
+        id: 27,
+        slug: "iq-city-print-hub",
+        name: "IQ City Print Hub",
+        category: "Local Business",
+        stack: "Rust + WASM",
+        summary: "Campus print & document hub on Mohunbagan Ave, Durgapur (6 AM–2 AM) with job checklist.",
+        live_url: "https://cyberia-org.github.io/iq-city-print-hub/",
+        repo_url: "https://github.com/cyberia-org/iq-city-print-hub",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -405,12 +415,12 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 26);
+        assert_eq!(project_count(), 27);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
-        assert_eq!(projects_by_category("local business").len(), 13);
+        assert_eq!(projects_by_category("local business").len(), 14);
         assert_eq!(projects_by_category("campus & community").len(), 7);
         assert_eq!(projects_by_category("CREATOR WEB").len(), 6);
         assert!(projects_by_category("unknown").is_empty());
