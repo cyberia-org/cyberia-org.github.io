@@ -237,6 +237,16 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/mahua-bagan-kali-mandir/",
         repo_url: "https://github.com/cyberia-org/mahua-bagan-kali-mandir",
     },
+    Project {
+        id: 22,
+        slug: "mondal-book-house",
+        name: "Mondal Book House",
+        category: "Local Business",
+        stack: "Rust + WASM",
+        summary: "Medical book store page at Mohunbagan Ave, B-Zone, Durgapur with reading-list builder.",
+        live_url: "https://cyberia-org.github.io/mondal-book-house/",
+        repo_url: "https://github.com/cyberia-org/mondal-book-house",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -355,12 +365,12 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 21);
+        assert_eq!(project_count(), 22);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
-        assert_eq!(projects_by_category("local business").len(), 10);
+        assert_eq!(projects_by_category("local business").len(), 11);
         assert_eq!(projects_by_category("campus & community").len(), 5);
         assert_eq!(projects_by_category("CREATOR WEB").len(), 6);
         assert!(projects_by_category("unknown").is_empty());
