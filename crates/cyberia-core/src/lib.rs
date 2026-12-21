@@ -297,6 +297,16 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/iq-city-print-hub/",
         repo_url: "https://github.com/cyberia-org/iq-city-print-hub",
     },
+    Project {
+        id: 28,
+        slug: "bijra-high-school",
+        name: "Bijra High School",
+        category: "Campus & Community",
+        stack: "Rust + WASM",
+        summary: "High school page at H8JW+GX4, Bijra Mahali Para Rd near IQ City Hospital with campus guide.",
+        live_url: "https://cyberia-org.github.io/bijra-high-school/",
+        repo_url: "https://github.com/cyberia-org/bijra-high-school",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -415,13 +425,13 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 27);
+        assert_eq!(project_count(), 28);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
         assert_eq!(projects_by_category("local business").len(), 14);
-        assert_eq!(projects_by_category("campus & community").len(), 7);
+        assert_eq!(projects_by_category("campus & community").len(), 8);
         assert_eq!(projects_by_category("CREATOR WEB").len(), 6);
         assert!(projects_by_category("unknown").is_empty());
     }
