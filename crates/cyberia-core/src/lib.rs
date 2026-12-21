@@ -257,6 +257,16 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/kcd-dada-bhai-hotel/",
         repo_url: "https://github.com/cyberia-org/kcd-dada-bhai-hotel",
     },
+    Project {
+        id: 24,
+        slug: "chemquest-durgapur",
+        name: "Chemquest (Supratim Sir)",
+        category: "Local Business",
+        stack: "Rust + WASM",
+        summary: "Chemistry coaching page at IQ City, MC2 2B, Durgapur for Boards, JEE & NEET UG.",
+        live_url: "https://cyberia-org.github.io/chemquest-durgapur/",
+        repo_url: "https://github.com/cyberia-org/chemquest-durgapur",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -375,12 +385,12 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 23);
+        assert_eq!(project_count(), 24);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
-        assert_eq!(projects_by_category("local business").len(), 12);
+        assert_eq!(projects_by_category("local business").len(), 13);
         assert_eq!(projects_by_category("campus & community").len(), 5);
         assert_eq!(projects_by_category("CREATOR WEB").len(), 6);
         assert!(projects_by_category("unknown").is_empty());
