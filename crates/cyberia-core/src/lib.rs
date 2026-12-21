@@ -227,6 +227,16 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/e-medicine-world/",
         repo_url: "https://github.com/cyberia-org/e-medicine-world",
     },
+    Project {
+        id: 21,
+        slug: "mahua-bagan-kali-mandir",
+        name: "Mahua Bagan Kali Mandir",
+        category: "Local Business",
+        stack: "Rust + WASM",
+        summary: "Hindu temple page at H8FJ+VJR, B-Zone, Durgapur with sanctum photo & darshan guide.",
+        live_url: "https://cyberia-org.github.io/mahua-bagan-kali-mandir/",
+        repo_url: "https://github.com/cyberia-org/mahua-bagan-kali-mandir",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -345,12 +355,12 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 20);
+        assert_eq!(project_count(), 21);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
-        assert_eq!(projects_by_category("local business").len(), 9);
+        assert_eq!(projects_by_category("local business").len(), 10);
         assert_eq!(projects_by_category("campus & community").len(), 5);
         assert_eq!(projects_by_category("CREATOR WEB").len(), 6);
         assert!(projects_by_category("unknown").is_empty());
