@@ -15,6 +15,7 @@ const FALLBACK_PROJECTS = [
   { id: 14, slug: "rs-pharamaceuticals", name: "RS Pharmaceuticals", category: "Local Business", stack: "Rust + WASM", summary: "Pharmacy & chemist landing page with storefront photo and medicine checklist.", live_url: "https://cyberia-org.github.io/rs-pharamaceuticals/", repo_url: "https://github.com/cyberia-org/rs-pharamaceuticals" },
   { id: 15, slug: "rx-pharmacy", name: "RX Pharmacy", category: "Local Business", stack: "Rust + WASM", summary: "Pharmacy & chemist page at IQ City Road with storefront photo & delivery info.", live_url: "https://cyberia-org.github.io/rx-pharmacy/", repo_url: "https://github.com/cyberia-org/rx-pharmacy" },
   { id: 16, slug: "savoolii", name: "savoolii (@savoolii)", category: "Creator Web", stack: "Rust + WASM", summary: "Creator landing page for @savoolii (oolii gang) with VOD search, watchlist & daily quest.", live_url: "https://cyberia-org.github.io/savoolii/", repo_url: "https://github.com/cyberia-org/savoolii" },
+  { id: 17, slug: "seckoohtv", name: "Charlyne (@seckoohtv)", category: "Creator Web", stack: "Rust + WASM", summary: "Creator landing page for Charlyne (@seckoohtv) with WoW VODs, queue & alt challenge.", live_url: "https://cyberia-org.github.io/seckoohtv/", repo_url: "https://github.com/cyberia-org/seckoohtv" },
 ];
 
 const FALLBACK_SERVICES = [
