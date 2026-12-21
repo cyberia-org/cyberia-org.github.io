@@ -277,6 +277,16 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/durgapur-water-treatment-plant/",
         repo_url: "https://github.com/cyberia-org/durgapur-water-treatment-plant",
     },
+    Project {
+        id: 26,
+        slug: "dsp-disposal-plant",
+        name: "DSP Disposal Plant",
+        category: "Campus & Community",
+        stack: "Rust + WASM",
+        summary: "Civic disposal facility page at H87P+HGC, B-Zone with bridge site photo & process modules.",
+        live_url: "https://cyberia-org.github.io/dsp-disposal-plant/",
+        repo_url: "https://github.com/cyberia-org/dsp-disposal-plant",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -395,13 +405,13 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 25);
+        assert_eq!(project_count(), 26);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
         assert_eq!(projects_by_category("local business").len(), 13);
-        assert_eq!(projects_by_category("campus & community").len(), 6);
+        assert_eq!(projects_by_category("campus & community").len(), 7);
         assert_eq!(projects_by_category("CREATOR WEB").len(), 6);
         assert!(projects_by_category("unknown").is_empty());
     }
