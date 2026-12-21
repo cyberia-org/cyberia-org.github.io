@@ -217,6 +217,16 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/lxwstxr/",
         repo_url: "https://github.com/cyberia-org/lxwstxr",
     },
+    Project {
+        id: 20,
+        slug: "e-medicine-world",
+        name: "E-Medicine World",
+        category: "Local Business",
+        stack: "Rust + WASM",
+        summary: "Pharmacy & chemist page at Shop 7 & 8, Shovapur, Mohunbagan Ave with visit checklist.",
+        live_url: "https://cyberia-org.github.io/e-medicine-world/",
+        repo_url: "https://github.com/cyberia-org/e-medicine-world",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -335,12 +345,12 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 19);
+        assert_eq!(project_count(), 20);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
-        assert_eq!(projects_by_category("local business").len(), 8);
+        assert_eq!(projects_by_category("local business").len(), 9);
         assert_eq!(projects_by_category("campus & community").len(), 5);
         assert_eq!(projects_by_category("CREATOR WEB").len(), 6);
         assert!(projects_by_category("unknown").is_empty());
