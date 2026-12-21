@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COCOMO II.2000 &amp; AI Tools Cost Report &mdash; cyberia-org</title>
+  <style>
+    :root { --bg:#0b0f17; --card:#121826; --border:#232c3f; --text:#e6edf7; --muted:#9fb0c9; --accent:#5eead4; --hi:#16243a; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1120px; margin:0 auto; padding:2rem 1.25rem 3.5rem; }
+    a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; margin-bottom:1.5rem; font-size:.92rem; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.25rem; margin-bottom:1.25rem; }
+    h1 { margin:.2rem 0 .5rem; font-size:1.65rem; }
+    h2 { margin:1.6rem 0 .7rem; font-size:1.18rem; color:var(--accent); }
+    p.sub { color:var(--muted); margin:.25rem 0 1rem; }
+    .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    th, td { padding:.55rem .6rem; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:var(--muted); font-weight:600; white-space:nowrap; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    tr.highlight { background:var(--hi); }
+    code { background:#1b2335; padding:.12rem .35rem; border-radius:4px; font-size:.86em; }
+    @media (max-width:520px) { .wrap { padding:1.25rem .85rem 2.5rem; } .card { padding:.9rem; } table { font-size:.8rem; } th, td { padding:.45rem .48rem; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="./index.html">&larr; Back to cyberia-org Portal</a>
+      <a href="https://github.com/cyberia-org/cyberia-org.github.io/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener">View Markdown Report on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h1>COCOMO II.2000 &amp; AI Tools Cost Report &mdash; <code>cyberia-org</code></h1>
+      <p class="sub">Standalone portal + <strong>30-repository organization rollup</strong> in <strong>USD &amp; INR</strong> (<code>85 INR/USD</code>), including Pro LLM tooling (<code>$353</code> / <code>30,000 INR</code>) and 2-laptop 3-year straight-line depreciation (<code>$941</code> / <code>80,000 INR</code> CapEx).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Executive Metric</th><th class="num"><code>cyberia-org.github.io</code> (Code)</th><th class="num">30-Repo Portfolio (Code)</th><th class="num">30-Repo Portfolio (All Text)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Codebase Size</strong></td><td class="num"><strong>883 SLOC</strong> (13 files)</td><td class="num"><strong>24,167 SLOC</strong> (326 files)</td><td class="num"><strong>26,045 SLOC</strong> (475 files)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Nominal</strong></td><td class="num">2.56 PM &middot; <strong>$28,864</strong> (24,53,407 INR)</td><td class="num">97.61 PM &middot; <strong>$1,098,772</strong> (9,33,95,658 INR)</td><td class="num">105.98 PM &middot; <strong>$1,193,026</strong> (10,14,07,183 INR)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Classical Calibrated</strong></td><td class="num">1.20 PM &middot; <strong>$13,520</strong> (11,49,161 INR)</td><td class="num">36.89 PM &middot; <strong>$415,275</strong> (3,52,98,343 INR)</td><td class="num">40.05 PM &middot; <strong>$450,897</strong> (3,83,26,252 INR)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; AI-Tools Calibrated</strong></td><td class="num">0.54 PM &middot; <strong>$6,035</strong> (5,12,983 INR)</td><td class="num">13.71 PM &middot; <strong>$154,296</strong> (1,31,15,193 INR)</td><td class="num">14.88 PM &middot; <strong>$167,532</strong> (1,42,40,220 INR)</td></tr>
+            <tr><td><strong>1-Month Direct Spend (AI Tools + HW Depr.)</strong></td><td class="num"><strong>$21</strong> (1,781 INR)</td><td class="num"><strong>$379</strong> (32,222 INR)</td><td class="num"><strong>$379</strong> (32,222 INR)</td></tr>
+            <tr class="highlight"><td><strong>Leverage (1-Mo vs. AI-Tools / Classical)</strong></td><td class="num"><strong>288x / 645x</strong></td><td class="num"><strong>258x / 695x</strong></td><td class="num"><strong>282x / 765x</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>1. AI Tools (Pro LLM) &amp; 2-Laptop Depreciation Direct Cost (30-Repo Portfolio)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Cost Scenario</th><th class="num">LLM (USD / INR)</th><th class="num">HW Depr. (USD / INR)</th><th class="num">Total (USD)</th><th class="num">Total (INR)</th><th class="num">vs. Classical</th><th class="num">vs. AI-Tools</th><th class="num">Savings</th></tr></thead>
+        <tbody>
+            <tr class="highlight"><td>1-Month Actual Sprint (100.0% pro-rata HW)</td><td class="num">$353 / 30,000</td><td class="num">$26 / 2,222</td><td class="num"><strong>$379</strong></td><td class="num"><strong>32,222</strong></td><td class="num"><strong>695x</strong></td><td class="num"><strong>258x</strong></td><td class="num">99.61%</td></tr>
+            <tr><td>COCOMO II.2000 AI-Tools (6.88 mo, full 2 laptops)</td><td class="num">$353 / 30,000</td><td class="num">$180 / 15,283</td><td class="num"><strong>$533</strong></td><td class="num"><strong>45,283</strong></td><td class="num"><strong>494x</strong></td><td class="num"><strong>184x</strong></td><td class="num">99.46%</td></tr>
+            <tr><td>COCOMO II.2000 Classical (9.54 mo, full 2 laptops)</td><td class="num">$353 / 30,000</td><td class="num">$249 / 21,206</td><td class="num"><strong>$602</strong></td><td class="num"><strong>51,206</strong></td><td class="num"><strong>437x</strong></td><td class="num"><strong>162x</strong></td><td class="num">99.38%</td></tr>
+            <tr><td>Full 100% CapEx Upper Bound (100.0% of $941 / 80,000 INR)</td><td class="num">$353 / 30,000</td><td class="num">$941 / 80,000</td><td class="num"><strong>$1,294</strong></td><td class="num"><strong>1,10,000</strong></td><td class="num"><strong>203x</strong></td><td class="num"><strong>76x</strong></td><td class="num">98.68%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. Standalone Portal SLOC Breakdown (<code>cyberia-org.github.io</code>)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Component / Language</th><th class="num">Files</th><th class="num">Total</th><th class="num">Blank</th><th class="num">Comments</th><th class="num">SLOC</th></tr></thead>
+        <tbody>
+            <tr><td>Web Frontend (<code>web/</code>)</td><td class="num">6</td><td class="num">417</td><td class="num">14</td><td class="num">2</td><td class="num"><strong>401</strong></td></tr>
+            <tr><td>Rust (<code>crates/*</code>)</td><td class="num">4</td><td class="num">459</td><td class="num">31</td><td class="num">6</td><td class="num"><strong>422</strong></td></tr>
+            <tr><td>Manifests, CI &amp; Scripts</td><td class="num">3</td><td class="num">66</td><td class="num">6</td><td class="num">0</td><td class="num"><strong>60</strong></td></tr>
+            <tr><td>Markdown Docs</td><td class="num">5</td><td class="num">72</td><td class="num">14</td><td class="num">0</td><td class="num"><strong>58</strong></td></tr>
+            <tr><td>Other Config</td><td class="num">2</td><td class="num">25</td><td class="num">4</td><td class="num">0</td><td class="num"><strong>21</strong></td></tr>
+          <tr class="highlight"><td><strong>Code, Configs &amp; Build Subtotal</strong></td><td class="num"><strong>13</strong></td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num"><strong>883</strong></td></tr>
+          <tr><td><strong>All Tracked Text Total</strong></td><td class="num"><strong>20</strong></td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num"><strong>962</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. COCOMO II.2000 Estimates &mdash; 30-Repo Portfolio Code &amp; Configs (K = 24.167)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+            <tr><td>Basic COCOMO 81 — Organic</td><td class="num">24.167</td><td class="num">68.01</td><td class="num">10,338.1</td><td class="num">12.43</td><td class="num">5.47</td><td class="num"><strong>$765,642</strong></td><td class="num"><strong>6,50,79,533</strong></td></tr>
+            <tr><td>Basic COCOMO 81 — Semi-Detached</td><td class="num">24.167</td><td class="num">106.25</td><td class="num">16,150.1</td><td class="num">12.80</td><td class="num">8.30</td><td class="num"><strong>$1,196,082</strong></td><td class="num"><strong>10,16,67,006</strong></td></tr>
+            <tr><td>COCOMO II.2000 — Nominal</td><td class="num">24.167</td><td class="num">97.61</td><td class="num">14,836.1</td><td class="num">15.75</td><td class="num">6.20</td><td class="num"><strong>$1,098,772</strong></td><td class="num"><strong>9,33,95,658</strong></td></tr>
+            <tr><td>COCOMO II.2000 — Classical Calibrated</td><td class="num">24.167</td><td class="num">36.89</td><td class="num">5,607.2</td><td class="num">11.56</td><td class="num">3.19</td><td class="num"><strong>$415,275</strong></td><td class="num"><strong>3,52,98,343</strong></td></tr>
+            <tr class="highlight"><td>COCOMO II.2000 — AI-Tools Calibrated</td><td class="num">24.167</td><td class="num">13.71</td><td class="num">2,083.4</td><td class="num">8.44</td><td class="num">1.62</td><td class="num"><strong>$154,296</strong></td><td class="num"><strong>1,31,15,193</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>4. All 30 <code>cyberia-org</code> Projects (Click Any Project for Full Report)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Repository</th><th class="num">Code SLOC</th><th class="num">All SLOC</th><th class="num">Nominal (USD / INR)</th><th class="num">Classical (USD / INR)</th><th class="num">AI-Tools (USD / INR)</th></tr></thead>
+        <tbody>
+            <tr><td><a href="./cocomo.html"><code>cyberia-org.github.io</code></a></td><td class="num">883</td><td class="num">962</td><td class="num">$28,864 / 24,53,407</td><td class="num">$13,520 / 11,49,161</td><td class="num"><strong>$6,035</strong> / 5,12,983</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/iq-city-md-4/cocomo.html"><code>iq-city-md-4</code></a></td><td class="num">428</td><td class="num">501</td><td class="num">$13,016 / 11,06,357</td><td class="num">$6,433 / 5,46,780</td><td class="num"><strong>$3,006</strong> / 2,55,549</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/iq-city-badminton-court/cocomo.html"><code>iq-city-badminton-court</code></a></td><td class="num">456</td><td class="num">529</td><td class="num">$13,955 / 11,86,206</td><td class="num">$6,865 / 5,83,496</td><td class="num"><strong>$3,195</strong> / 2,71,616</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/iq-city-complex/cocomo.html"><code>iq-city-complex</code></a></td><td class="num">420</td><td class="num">492</td><td class="num">$12,749 / 10,83,637</td><td class="num">$6,309 / 5,36,300</td><td class="num"><strong>$2,952</strong> / 2,50,952</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/md7-iq-city/cocomo.html"><code>md7-iq-city</code></a></td><td class="num">416</td><td class="num">488</td><td class="num">$12,615 / 10,72,293</td><td class="num">$6,248 / 5,31,063</td><td class="num"><strong>$2,925</strong> / 2,48,651</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/iq-city-facility-office/cocomo.html"><code>iq-city-facility-office</code></a></td><td class="num">427</td><td class="num">499</td><td class="num">$12,983 / 11,03,515</td><td class="num">$6,417 / 5,45,469</td><td class="num"><strong>$3,000</strong> / 2,54,975</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/tinku-ambulance/cocomo.html"><code>tinku-ambulance</code></a></td><td class="num">403</td><td class="num">475</td><td class="num">$12,182 / 10,35,501</td><td class="num">$6,048 / 5,14,049</td><td class="num"><strong>$2,837</strong> / 2,41,170</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/health-in-a-cup/cocomo.html"><code>health-in-a-cup</code></a></td><td class="num">378</td><td class="num">452</td><td class="num">$11,354 / 9,65,082</td><td class="num">$5,663 / 4,81,370</td><td class="num"><strong>$2,668</strong> / 2,26,758</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/saffron-grill/cocomo.html"><code>saffron-grill</code></a></td><td class="num">379</td><td class="num">453</td><td class="num">$11,387 / 9,67,890</td><td class="num">$5,679 / 4,82,676</td><td class="num"><strong>$2,675</strong> / 2,27,335</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/11-11-bistro/cocomo.html"><code>11-11-bistro</code></a></td><td class="num">380</td><td class="num">454</td><td class="num">$11,420 / 9,70,699</td><td class="num">$5,694 / 4,83,982</td><td class="num"><strong>$2,681</strong> / 2,27,912</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/friedwala-durgapur/cocomo.html"><code>friedwala-durgapur</code></a></td><td class="num">369</td><td class="num">443</td><td class="num">$11,057 / 9,39,843</td><td class="num">$5,525 / 4,69,619</td><td class="num"><strong>$2,607</strong> / 2,21,560</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/studio-kshitij/cocomo.html"><code>studio-kshitij</code></a></td><td class="num">1,347</td><td class="num">1,405</td><td class="num">$45,924 / 39,03,572</td><td class="num">$20,848 / 17,72,078</td><td class="num"><strong>$9,061</strong> / 7,70,153</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/jinnytty/cocomo.html"><code>jinnytty</code></a></td><td class="num">2,163</td><td class="num">2,485</td><td class="num">$77,311 / 65,71,406</td><td class="num">$33,886 / 28,80,298</td><td class="num"><strong>$14,291</strong> / 12,14,761</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/pillowdear/cocomo.html"><code>pillowdear</code></a></td><td class="num">1,808</td><td class="num">1,903</td><td class="num">$63,477 / 53,95,575</td><td class="num">$28,195 / 23,96,549</td><td class="num"><strong>$12,027</strong> / 10,22,294</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/rs-pharamaceuticals/cocomo.html"><code>rs-pharamaceuticals</code></a></td><td class="num">411</td><td class="num">462</td><td class="num">$12,449 / 10,58,129</td><td class="num">$6,171 / 5,24,517</td><td class="num"><strong>$2,891</strong> / 2,45,775</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/rx-pharmacy/cocomo.html"><code>rx-pharmacy</code></a></td><td class="num">413</td><td class="num">464</td><td class="num">$12,515 / 10,63,792</td><td class="num">$6,202 / 5,27,135</td><td class="num"><strong>$2,905</strong> / 2,46,926</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/savoolii/cocomo.html"><code>savoolii</code></a></td><td class="num">1,119</td><td class="num">1,155</td><td class="num">$37,452 / 31,83,428</td><td class="num">$17,237 / 14,65,155</td><td class="num"><strong>$7,580</strong> / 6,44,293</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/seckoohtv/cocomo.html"><code>seckoohtv</code></a></td><td class="num">967</td><td class="num">1,004</td><td class="num">$31,897 / 27,11,254</td><td class="num">$14,840 / 12,61,412</td><td class="num"><strong>$6,587</strong> / 5,59,856</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/chiochompi/cocomo.html"><code>chiochompi</code></a></td><td class="num">958</td><td class="num">995</td><td class="num">$31,571 / 26,83,517</td><td class="num">$14,699 / 12,49,373</td><td class="num"><strong>$6,528</strong> / 5,54,842</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/lxwstxr/cocomo.html"><code>lxwstxr</code></a></td><td class="num">1,057</td><td class="num">1,094</td><td class="num">$35,177 / 29,90,005</td><td class="num">$16,258 / 13,81,958</td><td class="num"><strong>$7,175</strong> / 6,09,908</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/e-medicine-world/cocomo.html"><code>e-medicine-world</code></a></td><td class="num">789</td><td class="num">827</td><td class="num">$25,503 / 21,67,765</td><td class="num">$12,046 / 10,23,872</td><td class="num"><strong>$5,416</strong> / 4,60,327</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/mahua-bagan-kali-mandir/cocomo.html"><code>mahua-bagan-kali-mandir</code></a></td><td class="num">843</td><td class="num">873</td><td class="num">$27,411 / 23,29,976</td><td class="num">$12,946 / 11,00,447</td><td class="num"><strong>$5,822</strong> / 4,94,887</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/mondal-book-house/cocomo.html"><code>mondal-book-house</code></a></td><td class="num">842</td><td class="num">874</td><td class="num">$27,376 / 23,26,936</td><td class="num">$12,930 / 10,99,012</td><td class="num"><strong>$5,815</strong> / 4,94,241</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/kcd-dada-bhai-hotel/cocomo.html"><code>kcd-dada-bhai-hotel</code></a></td><td class="num">831</td><td class="num">862</td><td class="num">$26,983 / 22,93,528</td><td class="num">$12,744 / 10,83,233</td><td class="num"><strong>$5,731</strong> / 4,87,145</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/chemquest-durgapur/cocomo.html"><code>chemquest-durgapur</code></a></td><td class="num">848</td><td class="num">880</td><td class="num">$27,590 / 23,45,177</td><td class="num">$13,031 / 11,07,627</td><td class="num"><strong>$5,860</strong> / 4,98,116</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/durgapur-water-treatment-plant/cocomo.html"><code>durgapur-water-treatment-plant</code></a></td><td class="num">830</td><td class="num">861</td><td class="num">$26,947 / 22,90,493</td><td class="num">$12,727 / 10,81,800</td><td class="num"><strong>$5,724</strong> / 4,86,501</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/dsp-disposal-plant/cocomo.html"><code>dsp-disposal-plant</code></a></td><td class="num">832</td><td class="num">863</td><td class="num">$27,018 / 22,96,563</td><td class="num">$12,761 / 10,84,667</td><td class="num"><strong>$5,739</strong> / 4,87,790</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/iq-city-print-hub/cocomo.html"><code>iq-city-print-hub</code></a></td><td class="num">994</td><td class="num">1,034</td><td class="num">$32,857 / 27,92,831</td><td class="num">$15,519 / 13,19,095</td><td class="num"><strong>$6,979</strong> / 5,93,236</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/bijra-high-school/cocomo.html"><code>bijra-high-school</code></a></td><td class="num">986</td><td class="num">1,026</td><td class="num">$32,566 / 27,68,122</td><td class="num">$15,381 / 13,07,425</td><td class="num"><strong>$6,918</strong> / 5,87,988</td></tr>
+            <tr><td><a href="https://cyberia-org.github.io/isekaijapanese/cocomo.html"><code>isekaijapanese</code></a></td><td class="num">1,190</td><td class="num">1,230</td><td class="num">$40,048 / 34,04,064</td><td class="num">$18,915 / 16,07,790</td><td class="num"><strong>$8,507</strong> / 7,23,071</td></tr>
+          <tr class="highlight"><td><strong>Combined 30-Repo Total</strong></td><td class="num"><strong>24,167</strong></td><td class="num"><strong>26,045</strong></td><td class="num"><strong>$1,098,772</strong> / 9,33,95,658</td><td class="num"><strong>$415,275</strong> / 3,52,98,343</td><td class="num"><strong>$154,296</strong> / 1,31,15,193</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
