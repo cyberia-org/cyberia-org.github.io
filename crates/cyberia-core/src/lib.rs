@@ -307,6 +307,16 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/bijra-high-school/",
         repo_url: "https://github.com/cyberia-org/bijra-high-school",
     },
+    Project {
+        id: 29,
+        slug: "isekaijapanese",
+        name: "Isekai Japanese School",
+        category: "Creator Web",
+        stack: "Rust + WASM",
+        summary: "Certified Japanese Teacher Vtuber (@IsekaiJapanese) hub with lesson filter & WASM mini-quiz.",
+        live_url: "https://cyberia-org.github.io/isekaijapanese/",
+        repo_url: "https://github.com/cyberia-org/isekaijapanese",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -425,14 +435,14 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 28);
+        assert_eq!(project_count(), 29);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
         assert_eq!(projects_by_category("local business").len(), 14);
         assert_eq!(projects_by_category("campus & community").len(), 8);
-        assert_eq!(projects_by_category("CREATOR WEB").len(), 6);
+        assert_eq!(projects_by_category("CREATOR WEB").len(), 7);
         assert!(projects_by_category("unknown").is_empty());
     }
 
