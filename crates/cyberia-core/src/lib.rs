@@ -262,12 +262,7 @@ pub fn project_count() -> usize {
     PROJECTS.len()
 }
 
-pub const CATEGORIES: &[&str] = &[
-    "All",
-    "Local Business",
-    "Campus & Community",
-    "Creator Web",
-];
+pub const CATEGORIES: &[&str] = &["All", "Local Business", "Campus & Community", "Creator Web"];
 
 /// Returns the project category filter list as a JSON array.
 pub fn categories_json() -> String {
