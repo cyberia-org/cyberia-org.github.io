@@ -247,6 +247,16 @@ pub const PROJECTS: &[Project] = &[
         live_url: "https://cyberia-org.github.io/mondal-book-house/",
         repo_url: "https://github.com/cyberia-org/mondal-book-house",
     },
+    Project {
+        id: 23,
+        slug: "kcd-dada-bhai-hotel",
+        name: "KCD (Dada Bhai Hotel)",
+        category: "Local Business",
+        stack: "Rust + WASM",
+        summary: "Cafe & eatery page at H8FM+R4J, B-Zone, Durgapur with Street View storefront & menu planner.",
+        live_url: "https://cyberia-org.github.io/kcd-dada-bhai-hotel/",
+        repo_url: "https://github.com/cyberia-org/kcd-dada-bhai-hotel",
+    },
 ];
 
 pub const SERVICES: &[Service] = &[
@@ -365,12 +375,12 @@ mod tests {
     fn all_returns_all_projects() {
         assert_eq!(projects_by_category("All").len(), PROJECTS.len());
         assert_eq!(projects_by_category("").len(), PROJECTS.len());
-        assert_eq!(project_count(), 22);
+        assert_eq!(project_count(), 23);
     }
 
     #[test]
     fn category_filter_case_insensitive() {
-        assert_eq!(projects_by_category("local business").len(), 11);
+        assert_eq!(projects_by_category("local business").len(), 12);
         assert_eq!(projects_by_category("campus & community").len(), 5);
         assert_eq!(projects_by_category("CREATOR WEB").len(), 6);
         assert!(projects_by_category("unknown").is_empty());
