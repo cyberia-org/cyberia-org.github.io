@@ -113,3 +113,36 @@
 | `bijra-high-school` | 986 | 1,026 | $32,566 (`27,68,122 INR`) | $15,381 (`13,07,425 INR`) | **$6,918** (`5,87,988 INR`) |
 | `isekaijapanese` | 1,190 | 1,230 | $40,048 (`34,04,064 INR`) | $18,915 (`16,07,790 INR`) | **$8,507** (`7,23,071 INR`) |
 | **Combined 30-Repo Total** | **24,167** | **26,045** | **$1,098,772** (`9,33,95,658 INR`) | **$415,275** (`3,52,98,343 INR`) | **$154,296** (`1,31,15,193 INR`) |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **8** attributed AI session(s) and enriched via `gh` for `cyberia-org/cyberia-org.github.io`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/cyberia-org.github.io`](https://github.com/cyberia-org/cyberia-org.github.io) (Public, `524 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **8** |
+| **Deduplicated Brain Data** | **10.00 MB** (`10,237.3 KB`) |
+| **Raw Brain On-Disk Footprint** | 14.26 MB (`14,601.7 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **209,256** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `10.36 KB/SLOC` (`211.8 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `19.54x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$6,724** (`5,71,550 INR`, `0.60 PM`) |
+| **Brain-Weighted Pro LLM Allocation (11.76% share)** | **$41** (`3,527 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 1,871.4 KB | 1.83 MB | 18.3% |
+| Steps, Tasks & Messages | 810.4 KB | 0.79 MB | 7.9% |
+| Scratch Scripts (`scratch/`) | 1,460.8 KB | 1.43 MB | 14.3% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 6,094.7 KB | 5.95 MB | 59.5% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
