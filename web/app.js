@@ -47,9 +47,10 @@ const workGrid = document.getElementById("work-grid");
 
 function makeLink(href, label) {
   const a = document.createElement("a");
-  a.href = href;
+  const safeHref = /^https?:\/\//i.test(String(href || "").trim()) ? href : "#";
+  a.href = safeHref;
   a.target = "_blank";
-  a.rel = "noopener";
+  a.rel = "noopener noreferrer";
   a.textContent = label;
   return a;
 }
